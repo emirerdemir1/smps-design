@@ -287,6 +287,5 @@ Copyright (c) 2026 Emir Erdemir.
 
 ## Related repositories
 
-- [signal-lab](https://github.com/emirerdemir1/signal-lab)
-- [rlc-response](https://github.com/emirerdemir1/rlc-response)
-- [filter-design](https://github.com/emirerdemir1/filter-design)
+- [power-flow](https://github.com/emirerdemir1/power-flow)
+- [motor-control](https://github.com/emirerdemir1/motor-control)
